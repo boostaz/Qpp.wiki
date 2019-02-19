@@ -10,3 +10,5 @@
 5. Go to Connection > SSH > AUTH > Private key file for authentication and browse your private file from 3.
 
 6. Click connect
+
+## How to add new user?

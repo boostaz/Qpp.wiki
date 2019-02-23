@@ -1,4 +1,6 @@
-## How to connect to the AWS machine (via default user)?
+Once you've create a EC2 instance Amazon generates a .pem ([Privacy-Enhanced Mail](https://en.wikipedia.org/wiki/Privacy-Enhanced_Mail)) file. 
+
+## How to connect to the AWS machine via Putty (via default user)?
 1. Install putty (incl. puttygen)
 
 2. Grab the .pem file from the shared box.com Folder

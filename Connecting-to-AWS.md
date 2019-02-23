@@ -5,7 +5,7 @@ Putty does not support the native .pem file.
 
 1. Install putty (incl. puttygen)
 
-2. Choose RSA and 2048 for the number of bits. Grab the .pem file from the shared box.com Folder (link in WhatsApp group). You need to choose All files (*.*) next to the file name field. 
+2. Choose RSA and 2048 for the number of bits. Grab the .pem file from the shared box.com Folder (link in WhatsApp group). You need to choose All files (\*.\*) next to the file name field. 
 
 3. You need to choose a password and **remember** it and choose **Save private key**
 

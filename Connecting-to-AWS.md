@@ -32,4 +32,4 @@ Putty does not support the native .pem file.
 - Login: ubuntu (Default) or your own username
 - SSH-Port: 22
 - RSA-/DSA-Key: Browse your file from Point 3 (How to connect to the AWS machine via Putty (for Windows user)?)
-- Sitzungsart: MATE
+- Session type: MATE

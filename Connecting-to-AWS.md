@@ -15,10 +15,6 @@ Putty does not support the native .pem file.
 
 6. Click connect
 
-## How to add new user?
-`adduser`
-
-
 ## How to connect to the AWS machine via X2go?
 
 1. Install X2go Client [X2Go Client](https://wiki.x2go.org/doku.php/doc:installation:start) 

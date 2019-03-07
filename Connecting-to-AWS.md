@@ -7,9 +7,9 @@ Putty does not support the native .pem file.
 
 2. Grab the .pem file from the shared box.com Folder (link in WhatsApp group) and Load into puttygen. Go to Conversion > Import key and choose the .pem file. 
 
-3. If you want you can choose Password. You need to **remember** it. Go to Conversion > Export Open SSH key and save it (e.g. id_rsa)
+3. If you want you can choose Password. You need to **remember** it. Go to Conversions > Export Open SSH key and save it (e.g. id_rsa)
 
-4. Open Putty paste the public DNS Adress (look for it in the AWS Management console) with the prefix ubuntu (e.g. ubuntu@<public_DNS_adress>)
+4. Open Putty paste the public DNS Adress (look for it in the AWS Management console) with the prefix ubuntu (e.g. ubuntu@<public_DNS_adress>). The public DNS adress may be changed after restarting the instance.
 
 5. Go to Connection > SSH > AUTH > Private key file for authentication and browse your private file from 3.
 

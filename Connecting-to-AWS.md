@@ -5,7 +5,7 @@ Putty does not support the native .pem file.
 
 1. Install putty (incl. puttygen) and open puttygen.
 
-2. Grab the .pem file from the shared box.com Folder (link in WhatsApp group). Go to Conversion > Import key and choose the .pem file. 
+2. Grab the .pem file from the shared box.com Folder (link in WhatsApp group) and Load into puttygen. Go to Conversion > Import key and choose the .pem file. 
 
 3. If you want you can choose Password. You need to **remember** it. Go to Conversion > Export Open SSH key and save it (e.g. id_rsa)
 

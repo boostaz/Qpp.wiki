@@ -1,0 +1,1 @@
+[a nice introduction on stack exchange](https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html)

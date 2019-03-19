@@ -1,7 +1,7 @@
 ## How to add new user?
 `adduser`
 ## How to delete a user?
-`luser`
+`deluser`
 ## How to switch to root?
 `sudo su`
 ## Show hidden files?
